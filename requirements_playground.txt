@@ -1,0 +1,8 @@
+streamlit==1.56.0
+scikit-uplift==0.5.1
+lightgbm==4.6.0
+scikit-learn==1.8.0
+pandas==3.0.2
+numpy==2.4.4
+matplotlib==3.10.8
+joblib==1.5.3
