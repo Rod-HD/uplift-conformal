@@ -1,0 +1,39 @@
+# Virtual environment — 555 MB, không commit
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Raw downloaded data (auto-downloaded lại khi chạy pipeline)
+data/
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Secrets / env
+.env
+*.env
+
+# Temp / build
+*.egg-info/
+dist/
+build/
+.pytest_cache/

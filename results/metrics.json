@@ -1,0 +1,34 @@
+{
+  "mens": {
+    "n_train": 25567,
+    "n_calib": 8523,
+    "n_test": 8523,
+    "auuc_tlearner": 0.589200606005859,
+    "auuc_slearner": 0.41095385060795614,
+    "coverage_90": 0.900035198873636,
+    "coverage_95": 0.9493136219640972,
+    "mean_width_90": 7.990445438021183,
+    "mean_width_95": 11.775450733715852,
+    "decisions": {
+      "uncertain": 7748,
+      "target": 572,
+      "skip": 203
+    }
+  },
+  "womens": {
+    "n_train": 25615,
+    "n_calib": 8539,
+    "n_test": 8539,
+    "auuc_tlearner": 0.05299536284497852,
+    "auuc_slearner": -0.11115232398196734,
+    "coverage_90": 0.9064293242768474,
+    "coverage_95": 0.949174376390678,
+    "mean_width_90": 8.243334457984378,
+    "mean_width_95": 12.624046456155124,
+    "decisions": {
+      "uncertain": 7782,
+      "target": 589,
+      "skip": 168
+    }
+  }
+}
